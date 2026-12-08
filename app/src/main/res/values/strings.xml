@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LITE TV</string>
+    <string name="brand_wordmark">LITE TV</string>
+    <string name="filter_tv_apps">TV Apps</string>
+    <string name="filter_all_apps">All Apps</string>
+    <string name="quick_live_tv">Live TV</string>
+    <string name="quick_settings">Settings</string>
+    <string name="quick_search">Search</string>
+    <string name="hero_hint">OK to launch · Hold OK or Menu for options</string>
+
+    <string name="section_pinned">Pinned</string>
+    <string name="section_recent">Recently Used</string>
+    <string name="section_all_tv">TV Apps</string>
+    <string name="section_all_apps">All Apps</string>
+
+    <string name="empty_apps">No launchable apps discovered</string>
+    <string name="empty_error">Unable to load apps</string>
+    <string name="empty_retry">Retry</string>
+    <string name="empty_open_settings">Open Settings</string>
+
+    <string name="app_type_tv">Android TV App</string>
+    <string name="app_type_mobile">App</string>
+    <string name="app_type_pinned">Pinned · Quick Dock</string>
+    <string name="a11y_app_card">%1$s, %2$s</string>
+
+    <string name="action_launch">Open App</string>
+    <string name="action_pin">Pin to Front</string>
+    <string name="action_unpin">Unpin from Front</string>
+    <string name="action_move_left">Move Left</string>
+    <string name="action_move_right">Move Right</string>
+    <string name="action_hide">Hide from Launcher</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_uninstall">Uninstall</string>
+
+    <string name="settings_title">LITE TV Settings</string>
+    <string name="settings_subtitle">Minimal dark tvOS-inspired launcher</string>
+    <string name="settings_artwork">Adaptive Artwork</string>
+    <string name="settings_adaptive_tint">Ambient Focus Tint</string>
+    <string name="settings_show_mobile">Show Non-TV Apps</string>
+    <string name="settings_sort">Sort Apps</string>
+    <string name="settings_accent">Accent Color</string>
+    <string name="settings_clock_format">Clock Format</string>
+    <string name="settings_show_clock">Show Clock</string>
+    <string name="settings_show_date">Show Date</string>
+    <string name="settings_hidden_manage">Manage Hidden Apps</string>
+    <string name="settings_clear_recent">Clear Recent History</string>
+    <string name="settings_overscan">Screen Margins</string>
+    <string name="settings_live_tv">Live TV App</string>
+    <string name="settings_unhide_all">Restore Hidden Apps</string>
+    <plurals name="settings_hidden_count">
+        <item quantity="one">%1$d hidden</item>
+        <item quantity="other">%1$d hidden</item>
+    </plurals>
+    <string name="settings_wifi">Network &amp; Wi-Fi</string>
+    <string name="settings_language">App Language</string>
+    <string name="settings_home">Set Default Launcher</string>
+    <string name="settings_android">Android TV Settings</string>
+    <string name="settings_about">About LITE TV</string>
+    <string name="settings_reset">Reset Settings</string>
+
+    <string name="settings_on">On</string>
+    <string name="settings_off">Off</string>
+    <string name="clock_24h">24-hour</string>
+    <string name="clock_12h">12-hour</string>
+    <string name="live_tv_auto">Auto</string>
+    <string name="live_tv_auto_named">Auto (%1$s)</string>
+
+    <string name="choose_artwork">Choose a backdrop</string>
+    <string name="choose_sort">Choose how apps are ordered</string>
+    <string name="choose_accent">Choose focus accent</string>
+    <string name="choose_overscan">Adjust screen margins</string>
+    <string name="choose_live_tv">Pick the app opened by the Live TV button</string>
+
+    <string name="about_message">LITE TV %1$s\nMinimal Android TV launcher</string>
+    <string name="reset_confirm_title">Reset settings?</string>
+    <string name="reset_confirm_message">Pinned apps, hidden apps, artwork, and all preferences will be cleared.</string>
+    <string name="hide_confirm_title">Hide app?</string>
+    <string name="hide_confirm_message">%1$s will be removed from the launcher. You can restore hidden apps from Settings.</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="selected">Selected</string>
+
+    <string name="search_title">Search apps</string>
+    <string name="search_hint">Type an app name…</string>
+    <string name="search_no_results">No matching apps</string>
+    <string name="search_voice">Voice search</string>
+    <string name="search_voice_prompt">Say an app name</string>
+    <string name="voice_unavailable">Voice search is not available</string>
+    <string name="search_actions_hint">Hold OK or press Menu for app options</string>
+
+    <string name="hidden_dialog_title">Hidden apps</string>
+    <string name="hidden_dialog_subtitle">Select an app to restore it to the launcher</string>
+    <string name="hidden_dialog_empty">No hidden apps</string>
+    <string name="hidden_restore_all">Restore all hidden apps</string>
+    <string name="hidden_restored">%1$s restored</string>
+
+    <string name="clear_recent_confirm_title">Clear recent history?</string>
+    <string name="clear_recent_confirm_message">Recently used apps will be removed. Pinned apps stay.</string>
+    <string name="clear_recent_done">Recent history cleared</string>
+
+    <string name="error_launch">Unable to launch %1$s</string>
+    <string name="error_settings_unavailable">Settings unavailable</string>
+    <string name="error_app_info">App info unavailable</string>
+    <string name="error_uninstall">Unable to uninstall %1$s</string>
+    <string name="uninstall_complete">App uninstalled</string>
+    <string name="uninstall_cancelled">Uninstall cancelled</string>
+
+    <string name="status_online">Network connected</string>
+    <string name="status_offline">No network connection</string>
+
+    <string name="artwork_midnight_sapphire">Midnight Sapphire</string>
+    <string name="artwork_obsidian_ember">Obsidian Ember</string>
+    <string name="artwork_aurora_slate">Aurora Slate</string>
+    <string name="artwork_alpine_dusk">Alpine Dusk</string>
+    <string name="artwork_kyoto_night">Kyoto Night</string>
+    <string name="artwork_ocean_moon">Ocean Moon</string>
+    <string name="sort_frequent">Most Used</string>
+    <string name="sort_manual">Manual</string>
+    <string name="sort_alphabetical">A–Z</string>
+    <string name="sort_recent">Recently Used</string>
+    <string name="accent_sapphire">Sapphire</string>
+    <string name="accent_ice">Ice</string>
+    <string name="accent_mint">Mint</string>
+    <string name="accent_amber">Amber</string>
+    <string name="accent_rose">Rose</string>
+    <string name="overscan_compact">Compact</string>
+    <string name="overscan_standard">Standard</string>
+    <string name="overscan_wide">Wide</string>
+
+    <string name="dream_label">LITE TV Prayer Times</string>
+    <string name="settings_prayer_city">Prayer Times City</string>
+    <string name="choose_prayer_city">Choose your city for the screensaver</string>
+    <string name="settings_prayer_method">Calculation Method</string>
+    <string name="choose_prayer_method">Choose prayer time calculation convention</string>
+    <string name="prayer_method_kemenag">Kemenag RI (20° / 18°)</string>
+    <string name="prayer_method_muhammadiyah">Muhammadiyah (18° / 18°)</string>
+    <string name="prayer_method_mwl">Muslim World League (18° / 17°)</string>
+    <string name="settings_prayer_offset">Time Offset</string>
+    <string name="choose_prayer_offset">Adjust prayer times by minutes</string>
+    <string name="prayer_offset_zero">0 min (Default)</string>
+    <string name="prayer_offset_positive">+%1$d min</string>
+    <string name="prayer_offset_negative">-%1$d min</string>
+    <string name="settings_screensaver">Screensaver</string>
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_sunrise">Sunrise</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+    <string name="prayer_next_hours_mins">%1$s in %2$dh %3$dm</string>
+    <string name="prayer_next_mins">%1$s in %2$dm</string>
+    <string name="prayer_time_now">It is time for %1$s</string>
+
+    <string-array name="dream_reminders">
+        <item>“Indeed, in the remembrance of Allah do hearts find rest.” (QS. Ar-Ra’d: 28)</item>
+        <item>“And He is with you wherever you are.” (QS. Al-Hadid: 4)</item>
+        <item>“So remember Me; I will remember you.” (QS. Al-Baqarah: 152)</item>
+        <item>“Indeed, with hardship comes ease.” (QS. Ash-Sharh: 6)</item>
+        <item>“SubhanAllah · Alhamdulillah · Allahu Akbar”</item>
+        <item>“My Lord, increase me in knowledge and grant me understanding.”</item>
+    </string-array>
+</resources>

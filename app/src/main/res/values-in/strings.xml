@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LITE TV</string>
+    <string name="brand_wordmark">LITE TV</string>
+    <string name="filter_tv_apps">Aplikasi TV</string>
+    <string name="filter_all_apps">Semua Aplikasi</string>
+    <string name="quick_live_tv">Live TV</string>
+    <string name="quick_settings">Pengaturan</string>
+    <string name="quick_search">Cari</string>
+    <string name="hero_hint">OK untuk membuka · Tahan OK atau Menu untuk opsi</string>
+
+    <string name="section_pinned">Disematkan</string>
+    <string name="section_recent">Terakhir Digunakan</string>
+    <string name="section_all_tv">Aplikasi TV</string>
+    <string name="section_all_apps">Semua Aplikasi</string>
+
+    <string name="empty_apps">Tidak ada aplikasi yang bisa dibuka</string>
+    <string name="empty_error">Gagal memuat aplikasi</string>
+    <string name="empty_retry">Coba Lagi</string>
+    <string name="empty_open_settings">Buka Pengaturan</string>
+
+    <string name="app_type_tv">Aplikasi Android TV</string>
+    <string name="app_type_mobile">Aplikasi</string>
+    <string name="app_type_pinned">Disematkan · Dock Cepat</string>
+    <string name="a11y_app_card">%1$s, %2$s</string>
+
+    <string name="action_launch">Buka Aplikasi</string>
+    <string name="action_pin">Sematkan</string>
+    <string name="action_unpin">Lepas Sematan</string>
+    <string name="action_move_left">Geser Kiri</string>
+    <string name="action_move_right">Geser Kanan</string>
+    <string name="action_hide">Sembunyikan dari Launcher</string>
+    <string name="action_app_info">Info Aplikasi</string>
+    <string name="action_uninstall">Copot Instalasi</string>
+
+    <string name="settings_title">Pengaturan LITE TV</string>
+    <string name="settings_subtitle">Launcher TV minimal bergaya tvOS</string>
+    <string name="settings_artwork">Artwork Adaptif</string>
+    <string name="settings_adaptive_tint">Tint Fokus Ambient</string>
+    <string name="settings_show_mobile">Tampilkan Aplikasi Non-TV</string>
+    <string name="settings_sort">Urutkan Aplikasi</string>
+    <string name="settings_accent">Warna Aksen</string>
+    <string name="settings_clock_format">Format Jam</string>
+    <string name="settings_show_clock">Tampilkan Jam</string>
+    <string name="settings_show_date">Tampilkan Tanggal</string>
+    <string name="settings_hidden_manage">Kelola Aplikasi Tersembunyi</string>
+    <string name="settings_clear_recent">Hapus Riwayat Terakhir</string>
+    <string name="settings_overscan">Margin Layar</string>
+    <string name="settings_live_tv">Aplikasi Live TV</string>
+    <string name="settings_unhide_all">Pulihkan Aplikasi Tersembunyi</string>
+    <plurals name="settings_hidden_count">
+        <item quantity="other">%1$d tersembunyi</item>
+    </plurals>
+    <string name="settings_wifi">Jaringan &amp; Wi-Fi</string>
+    <string name="settings_language">Bahasa Aplikasi</string>
+    <string name="settings_home">Jadikan Launcher Default</string>
+    <string name="settings_android">Pengaturan Android TV</string>
+    <string name="settings_about">Tentang LITE TV</string>
+    <string name="settings_reset">Reset Pengaturan</string>
+
+    <string name="settings_on">Aktif</string>
+    <string name="settings_off">Nonaktif</string>
+    <string name="clock_24h">24 jam</string>
+    <string name="clock_12h">12 jam</string>
+    <string name="live_tv_auto">Otomatis</string>
+    <string name="live_tv_auto_named">Otomatis (%1$s)</string>
+
+    <string name="choose_artwork">Pilih latar belakang</string>
+    <string name="choose_sort">Pilih urutan aplikasi</string>
+    <string name="choose_accent">Pilih warna aksen fokus</string>
+    <string name="choose_overscan">Atur margin layar</string>
+    <string name="choose_live_tv">Pilih aplikasi untuk tombol Live TV</string>
+
+    <string name="about_message">LITE TV %1$s\nLauncher Android TV minimal</string>
+    <string name="reset_confirm_title">Reset pengaturan?</string>
+    <string name="reset_confirm_message">Aplikasi disematkan, tersembunyi, artwork, dan semua preferensi akan dihapus.</string>
+    <string name="hide_confirm_title">Sembunyikan aplikasi?</string>
+    <string name="hide_confirm_message">%1$s akan dihapus dari launcher. Kamu bisa memulihkannya lewat Pengaturan.</string>
+
+    <string name="cancel">Batal</string>
+    <string name="selected">Dipilih</string>
+
+    <string name="search_title">Cari aplikasi</string>
+    <string name="search_hint">Ketik nama aplikasi…</string>
+    <string name="search_no_results">Tidak ada aplikasi yang cocok</string>
+    <string name="search_voice">Pencarian suara</string>
+    <string name="search_voice_prompt">Sebutkan nama aplikasi</string>
+    <string name="voice_unavailable">Pencarian suara tidak tersedia</string>
+    <string name="search_actions_hint">Tahan OK atau tekan Menu untuk opsi aplikasi</string>
+
+    <string name="hidden_dialog_title">Aplikasi tersembunyi</string>
+    <string name="hidden_dialog_subtitle">Pilih aplikasi untuk memulihkannya ke launcher</string>
+    <string name="hidden_dialog_empty">Tidak ada aplikasi tersembunyi</string>
+    <string name="hidden_restore_all">Pulihkan semua aplikasi tersembunyi</string>
+    <string name="hidden_restored">%1$s dipulihkan</string>
+
+    <string name="clear_recent_confirm_title">Hapus riwayat terakhir?</string>
+    <string name="clear_recent_confirm_message">Aplikasi yang terakhir digunakan akan dihapus. Aplikasi disematkan tetap ada.</string>
+    <string name="clear_recent_done">Riwayat terakhir dihapus</string>
+
+    <string name="error_launch">Tidak bisa membuka %1$s</string>
+    <string name="error_settings_unavailable">Pengaturan tidak tersedia</string>
+    <string name="error_app_info">Info aplikasi tidak tersedia</string>
+    <string name="error_uninstall">Tidak bisa mencopot %1$s</string>
+    <string name="uninstall_complete">Aplikasi dihapus</string>
+    <string name="uninstall_cancelled">Penghapusan dibatalkan</string>
+
+    <string name="status_online">Jaringan terhubung</string>
+    <string name="status_offline">Tidak ada koneksi jaringan</string>
+
+    <string name="artwork_midnight_sapphire">Midnight Sapphire</string>
+    <string name="artwork_obsidian_ember">Obsidian Ember</string>
+    <string name="artwork_aurora_slate">Aurora Slate</string>
+    <string name="artwork_alpine_dusk">Senja Pegunungan</string>
+    <string name="artwork_kyoto_night">Malam Kyoto</string>
+    <string name="artwork_ocean_moon">Laut Berbulan</string>
+    <string name="sort_frequent">Paling Sering Dibuka</string>
+    <string name="sort_manual">Manual</string>
+    <string name="sort_alphabetical">A–Z</string>
+    <string name="sort_recent">Terakhir Digunakan</string>
+    <string name="accent_sapphire">Sapphire</string>
+    <string name="accent_ice">Ice</string>
+    <string name="accent_mint">Mint</string>
+    <string name="accent_amber">Amber</string>
+    <string name="accent_rose">Rose</string>
+    <string name="overscan_compact">Sempit</string>
+    <string name="overscan_standard">Standar</string>
+    <string name="overscan_wide">Lebar</string>
+
+    <string name="dream_label">LITE TV Jadwal Sholat</string>
+    <string name="settings_prayer_city">Kota Jadwal Sholat</string>
+    <string name="choose_prayer_city">Pilih kota untuk screensaver jadwal sholat</string>
+    <string name="settings_prayer_method">Metode Hisab</string>
+    <string name="choose_prayer_method">Pilih standar perhitungan jadwal sholat</string>
+    <string name="prayer_method_kemenag">Kemenag RI (20° / 18°)</string>
+    <string name="prayer_method_muhammadiyah">Muhammadiyah (18° / 18°)</string>
+    <string name="prayer_method_mwl">Muslim World League (18° / 17°)</string>
+    <string name="settings_prayer_offset">Koreksi Waktu</string>
+    <string name="choose_prayer_offset">Sesuaikan jadwal sholat per menit</string>
+    <string name="prayer_offset_zero">0 menit (Standar)</string>
+    <string name="prayer_offset_positive">+%1$d menit</string>
+    <string name="prayer_offset_negative">-%1$d menit</string>
+    <string name="settings_screensaver">Screensaver</string>
+    <string name="prayer_fajr">Subuh</string>
+    <string name="prayer_sunrise">Terbit</string>
+    <string name="prayer_dhuhr">Dzuhur</string>
+    <string name="prayer_asr">Ashar</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isya</string>
+    <string name="prayer_next_hours_mins">%1$s dalam %2$dj %3$dm</string>
+    <string name="prayer_next_mins">%1$s dalam %2$dm</string>
+    <string name="prayer_time_now">Waktu %1$s telah tiba</string>
+
+    <string-array name="dream_reminders">
+        <item>“Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram.” (QS. Ar-Ra’d: 28)</item>
+        <item>“Dan Dia bersama kamu di mana saja kamu berada.” (QS. Al-Hadid: 4)</item>
+        <item>“Maka ingatlah kepada-Ku, niscaya Aku ingat kepadamu.” (QS. Al-Baqarah: 152)</item>
+        <item>“Sesungguhnya bersama kesulitan ada kemudahan.” (QS. Asy-Syarh: 6)</item>
+        <item>“SubhanAllah · Alhamdulillah · Allahu Akbar”</item>
+        <item>“Ya Rabb, tambahkanlah kepadaku ilmu dan berikanlah pemahaman.”</item>
+    </string-array>
+</resources>

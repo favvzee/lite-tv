@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_base">#060913</color>
+    <color name="bg_surface">#161B2A</color>
+    <color name="bg_glass_pill">#24FFFFFF</color>
+    <color name="bg_glass_pill_focused">#EBFFFFFF</color>
+
+    <color name="text_primary">#F5F7FA</color>
+    <color name="text_secondary">#B8C1D1</color>
+    <color name="text_muted">#7C879B</color>
+    <color name="text_on_light_pill">#0B0F19</color>
+
+    <color name="rim_unfocused">#29FFFFFF</color>
+    <color name="rim_focused">#F2FFFFFF</color>
+    <color name="accent_sapphire">#3B82F6</color>
+    <color name="status_online">#34D399</color>
+    <color name="status_offline">#64748B</color>
+</resources>

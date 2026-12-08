@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="overscan_horizontal">48dp</dimen>
+    <dimen name="overscan_vertical">28dp</dimen>
+    <dimen name="card_width">228dp</dimen>
+    <dimen name="card_height">128dp</dimen>
+    <dimen name="card_corner_radius">14dp</dimen>
+    <dimen name="card_spacing">20dp</dimen>
+    <dimen name="grid_card_width">192dp</dimen>
+    <dimen name="grid_card_height">108dp</dimen>
+    <dimen name="grid_card_spacing_horizontal">16dp</dimen>
+    <dimen name="grid_card_spacing_vertical">8dp</dimen>
+    <dimen name="row_height">188dp</dimen>
+    <dimen name="section_title_margin_top">4dp</dimen>
+</resources>

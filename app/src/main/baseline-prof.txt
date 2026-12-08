@@ -1,0 +1,11 @@
+Lcom/litetv/launcher/LiteTvApp;
+Lcom/litetv/launcher/ui/home/HomeActivity;
+Lcom/litetv/launcher/ui/home/HomeViewModel;
+Lcom/litetv/launcher/ui/home/AppDockAdapter;
+Lcom/litetv/launcher/ui/home/AdaptiveBackdropView;
+Lcom/litetv/launcher/core/data/AppDiscoveryRepository;
+Lcom/litetv/launcher/core/data/PreferencesStore;
+Lcom/litetv/launcher/core/data/ArtworkCacheManager;
+Lcom/litetv/launcher/core/model/TvAppItem;
+Lcom/litetv/launcher/ui/overlay/QuickSettingsPanel;
+Lcom/litetv/launcher/ui/overlay/SearchDialog;
