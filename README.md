@@ -22,7 +22,8 @@ Launcher Android TV yang ringan, cepat, dan bebas iklan dengan tampilan gelap mi
 ## Cara Install ke Android TV
 
 ### Cara 1 — Langsung dari TV / HP (Tanpa PC)
-1. Download file `app-release.apk` terbaru dari halaman **GitHub Releases** (atau masukkan kode **Downloader** di aplikasi *Downloader* pada TV).
+1. Buka aplikasi **Downloader** di Android TV lalu masukkan kode **`6629912`** (atau link `http://aftv.news/6629912`).
+   *Alternatif:* download langsung [`app-release.apk`](https://github.com/favvzee/lite-tv/releases/latest/download/app-release.apk) dari halaman **GitHub Releases**.
 2. Jika diminta, izinkan **Install unknown apps** untuk aplikasi Downloader / File Manager.
 3. Install lalu buka **LITE TV**.
 4. Untuk menjadikannya launcher utama, buka **Pengaturan → Jadikan Launcher Default** di dalam LITE TV.
