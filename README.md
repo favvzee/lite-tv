@@ -50,6 +50,16 @@ Standalone lightweight Android TV launcher built in Kotlin with a minimal fullsc
 3. Install and open **LITE TV**.
 4. To set it as your default Home screen, go to **Settings → Set Default Launcher** inside LITE TV (if your TV firmware hides the system Home picker, use a button-mapper app or ADB: `adb shell cmd package set-home-activity com.litetv.launcher/.ui.home.HomeActivity`).
 
+### Quick PC Installer via Wi-Fi Debugging
+
+If your Android TV has **Developer Options → USB / Network Debugging** enabled on the same Wi-Fi, run:
+
+```powershell
+.\scripts\install-to-tv.ps1
+```
+
+The script prompts for your TV's IP address, downloads the latest release APK (if no local APK is present), installs it, and optionally sets LITE TV as your default launcher.
+
 ## Build & Sideload
 
 ```powershell
